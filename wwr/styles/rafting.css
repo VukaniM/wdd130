@@ -519,3 +519,363 @@ h2 {
         gap: 12px;
     }
 }
+
+/* ==========================================================
+   Home page and Trips page additions (same shared stylesheet)
+   ========================================================== */
+
+/* Full-width hero image with absolutely positioned heading */
+.home-hero {
+    position: relative;
+    width: 100%;
+    height: 440px;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    background-color: var(--accent-color);
+}
+
+.home-hero > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home-hero .hero-message {
+    position: absolute;
+    left: 5%;
+    bottom: 12%;
+    max-width: 480px;
+    padding: 18px 24px;
+    text-align: left;
+    background: rgba(57, 32, 141, 0.9);
+    color: #ffffff;
+    border-left: 8px solid var(--primary-color);
+}
+
+.home-hero .hero-message h1 {
+    text-align: left;
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.home-hero .hero-message p {
+    margin-top: 8px;
+    font-size: 1rem;
+}
+
+/* Buttons shared by call-to-action links */
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    color: #ffffff;
+    background-color: var(--accent-color);
+    border: 2px solid var(--accent-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn:hover,
+.btn:focus {
+    color: var(--accent-color);
+    background-color: var(--primary-color);
+}
+
+.btn-light {
+    color: var(--accent-color);
+    background-color: #ffffff;
+    border-color: #ffffff;
+}
+
+.btn-light:hover,
+.btn-light:focus {
+    color: #ffffff;
+    background-color: transparent;
+    border-color: #ffffff;
+}
+
+/* Purpose and offerings: CSS grid with text and images */
+.welcome {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    grid-template-areas:
+        "intro  photo1 photo2"
+        "offers offers photo2";
+    gap: 18px;
+}
+
+.welcome .intro {
+    grid-area: intro;
+    padding: 18px;
+    background-color: #f7f7f7;
+    border: 1px solid var(--border-color);
+}
+
+.welcome .offers {
+    grid-area: offers;
+    padding: 18px;
+    background-color: var(--primary-color);
+    border: 1px solid var(--border-color);
+}
+
+.welcome h2 {
+    margin-bottom: 10px;
+    text-align: left;
+    font-size: 1.35rem;
+}
+
+.welcome ul {
+    padding-left: 20px;
+}
+
+.welcome li + li {
+    margin-top: 6px;
+}
+
+.welcome figure {
+    border: 1px solid var(--border-color);
+    background-color: #eeeeee;
+}
+
+.welcome .photo1 {
+    grid-area: photo1;
+}
+
+.welcome .photo2 {
+    grid-area: photo2;
+}
+
+.welcome figure img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    object-fit: cover;
+}
+
+/* Call to action band */
+.cta-band {
+    padding: 28px 6%;
+    text-align: center;
+    color: #ffffff;
+    background-color: var(--accent-color);
+    border: 1px solid var(--border-color);
+}
+
+.cta-band h2 {
+    margin-bottom: 8px;
+    font-size: 1.6rem;
+}
+
+.cta-band p {
+    max-width: 620px;
+    margin: 0 auto 16px;
+}
+
+/* Newsletter */
+.newsletter-signup {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 24px;
+    align-items: center;
+    padding: 20px 4%;
+    background-color: #f7f7f7;
+    border: 1px solid var(--border-color);
+}
+
+.newsletter-signup h2 {
+    margin-bottom: 8px;
+    text-align: left;
+    font-size: 1.4rem;
+}
+
+.newsletter-signup form {
+    display: grid;
+    gap: 10px;
+}
+
+.newsletter-signup label {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 0.9rem;
+}
+
+.newsletter-signup input {
+    width: 100%;
+    padding: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    border: 1px solid #888888;
+    border-radius: 3px;
+}
+
+.newsletter-signup button {
+    padding: 10px;
+    color: #ffffff;
+    background-color: var(--accent-color);
+    border: 0;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter-signup button:hover,
+.newsletter-signup button:focus {
+    background-color: #2a1766;
+}
+
+/* ---------------- Trips page ---------------- */
+.trips-intro {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: center;
+    padding: 20px 4%;
+    background-color: var(--primary-color);
+    border: 1px solid var(--border-color);
+}
+
+.trips-intro h1 {
+    margin-bottom: 8px;
+    text-align: left;
+    font-size: 1.8rem;
+}
+
+.trips-intro .btn {
+    justify-self: center;
+    text-align: center;
+}
+
+.trip-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.trip-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #f7f7f7;
+    border: 1px solid var(--border-color);
+}
+
+.trip-card img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    background-color: #eeeeee;
+}
+
+.trip-card .trip-body {
+    flex: 1;
+    padding: 14px 16px 16px;
+}
+
+.trip-card h2 {
+    margin-bottom: 4px;
+    text-align: left;
+    font-size: 1.25rem;
+}
+
+.trip-card .trip-meta {
+    margin-bottom: 8px;
+    color: var(--accent-color);
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.trip-card p {
+    font-size: 0.9rem;
+}
+
+.trip-card ul {
+    margin-top: 8px;
+    padding-left: 18px;
+    font-size: 0.9rem;
+}
+
+.trip-table {
+    padding: 16px 4%;
+    background-color: #f7f7f7;
+    border: 1px solid var(--border-color);
+}
+
+.trip-table h2 {
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+.trip-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    font-size: 0.9rem;
+}
+
+.trip-table caption {
+    padding-bottom: 8px;
+    text-align: left;
+    font-size: 0.85rem;
+}
+
+.trip-table th,
+.trip-table td {
+    padding: 8px 10px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.trip-table thead th {
+    color: #ffffff;
+    background-color: var(--accent-color);
+}
+
+.trip-table tbody tr:nth-child(even) {
+    background-color: #f0eaff;
+}
+
+@media (max-width: 900px) {
+    .welcome {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "intro  intro"
+            "photo1 photo2"
+            "offers offers";
+    }
+
+    .trip-list {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .home-hero {
+        height: 360px;
+    }
+
+    .home-hero .hero-message {
+        left: 4%;
+        right: 4%;
+        bottom: 6%;
+        max-width: none;
+        padding: 12px 16px;
+    }
+
+    .home-hero .hero-message h1 {
+        font-size: 1.5rem;
+    }
+
+    .newsletter-signup,
+    .trips-intro,
+    .trip-list {
+        grid-template-columns: 1fr;
+    }
+}
